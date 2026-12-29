@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+</head>
+<body>
+    <h1>Book Appointment</h1>
+    <form action="/book_appointment" method="POST">
+        <label for="patient_name">Patient Name:</label><br>
+        <input type="text" id="patient_name" name="patient_name" required><br>
+
+        <label for="patient_number">Patient Number:</label><br>
+        <input type="text" id="patient_number" name="patient_number" required><br>
+
+        <label for="doctor_name">Doctor name:</label><br>
+        <input type="text" id="doctor_name" name="doctor_name" required><br>
+        
+        <label for="appointment_time">Appointment Time:</label><br>
+        <input type="datetime-local" id="appointment_time" name="appointment_time" required><br>
+        
+        <button type="submit">Book Appointment</button>
+    </form>
+</body>
+</html>
